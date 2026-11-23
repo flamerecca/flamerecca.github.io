@@ -70,6 +70,7 @@
 - 2026-08 企業內訓：Odoo ERP 入門教學
 - 2026-08 企業內訓：n8n Agentic Workflow 開發教學
 - 2026-09 企業內訓：Odoo MRP 包含 QC 流程教學
+- 2026-11 企業內訓：n8n Agentic Workflow 開發教學
 
 ## 演講經歷
 ### 2019
