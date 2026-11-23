@@ -137,6 +137,8 @@
 - 2026-07-19 [Google Cloud Next 2026 ＆ Kotlin Turns 15Yrs Party 活動：KotlinConf26 重磅摘要](https://gdg.community.dev/events/details/google-gdg-taoyuan-presents-google-cloud-next-2026-kotlin-turns-15yrs-party-huo-dong/)
 - 2026-07-21 [Laravel 新手小聚：Kotlin & Laravel 大亂鬥](https://www.accupass.com/event/2607140711316005009360)
 - 2026-09-11 [JCConf 2026：當 Kotlin 遇上三大後端框架：Spring Boot、Quarkus 與 Ktor 的生態系決戰與架構實踐](https://jcconf.tw/2026/)
+- 2026-10-20 [還可以在 PHP 裡面寫 C？PHP FFI 上場時機與使用的陷阱 - Recca Chao](https://www.accupass.com/event/2610121000154241406310)
+
 
 ## 舉辦活動
 ### 2021
@@ -190,6 +192,7 @@
 ### 2026
 - 2026-03-30 [Digital Rogue Meetup #14：數位遊牧的專屬特助：自動化工具如何讓你邊玩邊賺](https://www.meetup.com/taiwan-digital-rogue/events/313756571/)
 - 2026-07-19 [Google Cloud Next 2026 ＆ Kotlin Turns 15Yrs Party 活動：KotlinConf26 重磅摘要](https://gdg.community.dev/events/details/google-gdg-taoyuan-presents-google-cloud-next-2026-kotlin-turns-15yrs-party-huo-dong/)
+- 2026-11-21 [共聚年會 GatherConf 2026](https://gatherconf.net/)
 
 ## 戰略夥伴
 - [Taiwan Kotlin User Group](https://taiwan-kotlin-user-group.github.io/)
